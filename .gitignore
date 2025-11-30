@@ -1,0 +1,27 @@
+# Spring Boot
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/**/*.log
+backend/help.md
+backend/.settings/
+backend/.classpath
+backend/.project
+backend/bin/
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.npm/
+frontend/.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.iml
+.DS_Store
+
+# Misc
+*.zip
